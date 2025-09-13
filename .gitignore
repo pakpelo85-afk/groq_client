@@ -1,0 +1,21 @@
+﻿# --- SECRETOS (NO SUBIR) ---
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+**/*.env
+*.key
+*.pem
+
+# --- Flutter / Dart ---
+.dart_tool/
+build/
+
+# --- Node ---
+node_modules/
+
+# --- IDE / SO ---
+.vscode/
+.idea/
+.DS_Store
